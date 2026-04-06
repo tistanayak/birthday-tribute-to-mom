@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 42nd Birthday – Mrs. Nandini Nayak</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ FILM BURN OVERLAY ░░ -->
+  <div id="film-burn" class="film-burn"></div>
+
+  <!-- ░░ GRAIN OVERLAY ░░ -->
+  <div class="grain-overlay"></div>
+
+  <!-- ░░ CONFETTI CANVAS ░░ -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- ░░ FLOATING HEARTS ░░ -->
+  <div id="hearts-container"></div>
+
+  <!-- ░░ AUDIO CONTROLS ░░ -->
+  <div class="audio-widget" id="audio-widget">
+    <button class="audio-btn" id="audio-btn" title="Play Music">
+      <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="pause-icon" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+    <span class="audio-label">♪ Birthday Melody</span>
+    <audio id="bg-music" loop>
+      <!-- User should place a file named birthday.mp3 in the audio/ folder -->
+      <source src="YTDown.com_YouTube_Do-Patti-Maiyya-Full-Video-Kriti-Sanon-K_Media_daJoED_gp8U_009_128k.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       SECTION 1 — HERO
+  ══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- animated gradient bg -->
+    <div class="hero-bg"></div>
+    <!-- projector beam -->
+    <div class="projector-beam"></div>
+
+    <!-- balloons -->
+    <div id="balloons-container"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ A Cinematic Celebration ✦</p>
+      <h1 class="hero-title" id="hero-title"></h1>
+      <p class="hero-sub">You're loved beyond words ❤️</p>
+      <button class="celebrate-btn" id="celebrate-btn">
+        <span>Celebrate</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </button>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll to relive the memories</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECTION 2 — FILM REEL GALLERY
+  ══════════════════════════════════════════ -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">── Reel of Memories ──</p>
+      <h2 class="section-title">A Life in Beautiful Frames</h2>
+    </div>
+
+    <!-- film strip wrapper -->
+    <div class="film-strip-outer">
+      <!-- top perforations -->
+      <div class="perforations top" id="perf-top"></div>
+
+      <div class="film-track-wrapper" id="film-track-wrapper">
+        <div class="film-track" id="film-track">
+          <!-- frames injected by JS -->
+        </div>
+      </div>
+
+      <!-- bottom perforations -->
+      <div class="perforations bottom" id="perf-bottom"></div>
+
+      <!-- projector sweep -->
+      <div class="proj-sweep"></div>
+    </div>
+
+    <!-- lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightbox-close">✕</button>
+      <div class="lightbox-inner">
+        <img id="lightbox-img" src="" alt="Memory" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECTION 3 — MESSAGES
+  ══════════════════════════════════════════ -->
+  <section class="messages-section" id="messages">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">── From the Heart ──</p>
+      <h2 class="section-title">Words of Love</h2>
+    </div>
+
+    <div class="messages-grid">
+      <div class="msg-card reveal" style="--delay:0.1s">
+        <div class="msg-quote-mark">"</div>
+        <p class="msg-text">শুভ জন্মদিন মা! তোমাকে অনেক ভালোবাসি।</p>
+        <p class="msg-author">— তিস্তা ও সংকদীপ ❤️</p>
+      </div>
+      <div class="msg-card reveal" style="--delay:0.25s">
+        <div class="msg-quote-mark">"</div>
+        <p class="msg-text">তুমি আমাদের জীবনের সবচেয়ে বড় শক্তি। সবসময় সুস্থ ও সুখে থেকো।</p>
+        <p class="msg-author">— পরিবার 🌸</p>
+      </div>
+      <div class="msg-card reveal" style="--delay:0.4s">
+        <div class="msg-quote-mark">"</div>
+        <p class="msg-text">তোমার হাসি আমাদের পৃথিবীকে সুন্দর করে তোলে। শুভ জন্মদিন!</p>
+        <p class="msg-author">— সকলের পক্ষ থেকে 🌷</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-hearts">
+      <span>❤</span><span>❤</span><span>❤</span>
+    </div>
+    <p class="footer-text">With love, your family ❤️</p>
+    <p class="footer-sub">Mrs. Nandini Nayak · 42 Years of Grace & Light</p>
+    <div class="footer-divider"></div>
+    <p class="footer-copy">Made with love · A Cinematic Birthday Experience</p>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
